@@ -1,0 +1,56 @@
+[
+  {
+    "subject": "polished metal surface with iridescent rainbow reflections",
+    "setting": "abstract macro surface, no background context",
+    "style": "macro photography",
+    "lighting": "strong high contrast light",
+    "palette": ["gray", "white", "purple"],
+    "composition": "close-up",
+    "avoid": ["logo"]
+  },
+  {
+    "subject": "neon grid stretching to the horizon",
+    "setting": "synthwave sunset skyline over a neon grid",
+    "style": "flat vector illustration",
+    "lighting": "glowing neon backlight",
+    "palette": ["pink", "purple", "black"],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "lone small light glowing in the mist",
+    "setting": "fog over a dark still lake",
+    "style": "minimal geometric",
+    "lighting": "dim soft ambient glow",
+    "palette": ["gray", "blue", "black"],
+    "composition": "wide negative space",
+    "avoid": []
+  },
+  {
+    "subject": "black and white geometric stripes pattern",
+    "setting": "abstract flat graphic background",
+    "style": "minimal geometric",
+    "lighting": "high contrast stark light",
+    "palette": ["black", "white"],
+    "composition": "symmetrical",
+    "avoid": []
+  },
+  {
+    "subject": "pastel clouds and floating glass spheres",
+    "setting": "soft dreamy pastel sky",
+    "style": "3D render",
+    "lighting": "soft diffused light",
+    "palette": ["pink", "blue", "white"],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "liquid mercury droplets on a dark surface",
+    "setting": "abstract metallic background",
+    "style": "macro photography",
+    "lighting": "sharp reflective light",
+    "palette": ["gray", "purple", "blue"],
+    "composition": "close-up",
+    "avoid": ["text", "logo"]
+  }
+]
