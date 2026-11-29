@@ -1,0 +1,182 @@
+{
+ "client": 5,
+ "question": "порядок звеньев: резкость до стилизации (A) против после (B)",
+ "model": "stabilityai/sd-turbo",
+ "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106
+ ],
+ "size_gen": 512,
+ "stylize": {
+  "size": 192,
+  "content_layer": "relu4_2",
+  "style_layers": [
+   "relu1_1",
+   "relu2_1",
+   "relu3_1",
+   "relu4_1",
+   "relu5_1"
+  ],
+  "ratio": 0.01,
+  "init": "content",
+  "steps": 40,
+  "color": "full",
+  "seed": 101
+ },
+ "style_image": "style_seurat.jpg",
+ "unsharp": {
+  "amount": 1.0,
+  "sigma": 1.0
+ },
+ "clip": "openai/clip-vit-large-patch14@32bd64288804d66eefd0ccbe215aa642df71cc41",
+ "prompts": {
+  "A": [
+   "polished metal surface with iridescent rainbow reflections, abstract macro surface, no background context, macro photography, strong high contrast light, gray and white and purple colors, close-up composition, no logo",
+   "neon grid stretching to the horizon, synthwave sunset skyline over a neon grid, flat vector illustration, glowing neon backlight, pink and purple and black colors, centered composition",
+   "lone small light glowing in the mist, fog over a dark still lake, minimal geometric, dim soft ambient glow, gray and blue and black colors, wide negative space composition",
+   "black and white geometric stripes pattern, abstract flat graphic background, minimal geometric, high contrast stark light, black and white colors, symmetrical composition",
+   "pastel clouds and floating glass spheres, soft dreamy pastel sky, 3D render, soft diffused light, pink and blue and white colors, centered composition",
+   "liquid mercury droplets on a dark surface, abstract metallic background, macro photography, sharp reflective light, gray and purple and blue colors, close-up composition, no text, no logo"
+  ],
+  "B": [
+   "chrome waves frozen in motion, cover art for an electronic music release, brushed metal surface with iridescent reflections, macro photography style, strong contrast, no text, no logo, no people",
+   "a neon grid on a dark horizon, cover art for an electronic music release, brushed metal surface with iridescent reflections, macro photography style, strong contrast, no text, no logo, no people",
+   "fog over a dark lake with one light, cover art for an electronic music release, brushed metal surface with iridescent reflections, macro photography style, strong contrast, no text, no logo, no people",
+   "black and white geometric stripes, cover art for an electronic music release, brushed metal surface with iridescent reflections, macro photography style, strong contrast, no text, no logo, no people",
+   "glass spheres over pastel clouds, cover art for an electronic music release, brushed metal surface with iridescent reflections, macro photography style, strong contrast, no text, no logo, no people",
+   "liquid mercury droplets, cover art for an electronic music release, brushed metal surface with iridescent reflections, macro photography style, strong contrast, no text, no logo, no people"
+  ]
+ },
+ "results": {
+  "A": {
+   "clip_brief_raw": [
+    24.17,
+    20.64,
+    19.75,
+    16.58,
+    17.03,
+    24.68
+   ],
+   "clip_brief_final": [
+    19.44,
+    19.46,
+    18.14,
+    19.74,
+    19.82,
+    22.61
+   ],
+   "clip_theme_final": [
+    22.96,
+    23.68,
+    22.03,
+    16.84,
+    27.78,
+    25.79
+   ],
+   "diversity_raw": 0.3068,
+   "diversity_final": 0.2921,
+   "content_dist": [
+    0.5338,
+    0.562,
+    1.0409,
+    0.6884,
+    0.4606,
+    0.5227
+   ],
+   "style_dist": [
+    0.8926,
+    1.4645,
+    0.4915,
+    1.5972,
+    1.1813,
+    1.1786
+   ],
+   "edge_final": [
+    0.0591,
+    0.0837,
+    0.0249,
+    0.0929,
+    0.0518,
+    0.0729
+   ]
+  },
+  "B": {
+   "clip_brief_raw": [
+    25.8,
+    20.71,
+    19.73,
+    22.84,
+    23.03,
+    24.78
+   ],
+   "clip_brief_final": [
+    23.73,
+    18.59,
+    18.48,
+    20.8,
+    24.65,
+    21.65
+   ],
+   "clip_theme_final": [
+    25.4,
+    23.09,
+    22.66,
+    19.11,
+    24.58,
+    25.92
+   ],
+   "diversity_raw": 0.2681,
+   "diversity_final": 0.2553,
+   "content_dist": [
+    0.6481,
+    0.6714,
+    1.3566,
+    0.7343,
+    0.5108,
+    0.5892
+   ],
+   "style_dist": [
+    1.5596,
+    2.1288,
+    0.7909,
+    2.9447,
+    1.3106,
+    1.8471
+   ],
+   "edge_final": [
+    0.0881,
+    0.113,
+    0.0385,
+    0.1367,
+    0.0555,
+    0.0993
+   ]
+  },
+  "blind_key": {
+   "1": "A1",
+   "2": "B1",
+   "3": "A3",
+   "4": "A4",
+   "5": "B5",
+   "6": "A5",
+   "7": "B2",
+   "8": "B6",
+   "9": "B4",
+   "10": "B3",
+   "11": "A6",
+   "12": "A2"
+  },
+  "repeat_A1": {
+   "sha_repeat": "ebd105d53da1cccf",
+   "sha_saved": "ebd105d53da1cccf",
+   "equal": true
+  }
+ },
+ "date": "2026-11-29 12:35",
+ "torch": "2.15.0+cu132"
+}
